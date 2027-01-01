@@ -8,7 +8,7 @@
     "custom/omarchy",
     "custom/sep",
     "niri/workspaces",
-    "custom/sep",
+    //"custom/sep",
     //"mpris",
     "",
   ],
